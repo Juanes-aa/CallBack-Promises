@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>7. Registro de aprendices (callback + promesa + localStorage)</title><link rel="stylesheet" href="../CSS/style.css"></head>
+<body><a href="../index.html">← Volver</a><h1>7. Registro de aprendices (callback + promesa + localStorage)</h1>
+<form id="formRegistro">
+  <input id="nombre" name="nombre" type="text" placeholder="Nombre">
+  <span id="errorNombre" class="error"></span>
+  <input id="documento" name="documento" type="text" placeholder="Documento (6-12 dígitos)">
+  <span id="errorDocumento" class="error"></span>
+  <input id="correo" name="correo" type="email" placeholder="Correo">
+  <span id="errorCorreo" class="error"></span>
+  <select id="programa" name="programa">
+    <option value="">-- Programa --</option>
+    <option>Desarrollo de Software</option>
+    <option>Análisis de Datos</option>
+    <option>Multimedia</option>
+  </select>
+  <span id="errorPrograma" class="error"></span>
+  <select id="modalidad" name="modalidad">
+    <option>Presencial</option><option>Virtual</option>
+  </select>
+  <textarea id="observaciones" name="observaciones" placeholder="Observaciones"></textarea>
+  <button type="submit">Guardar</button>
+</form>
+<p id="estadoSistema"></p>
+<p>Total: <strong id="contador">0</strong> <button id="btnLimpiarTodo" type="button">Limpiar todo</button></p>
+<table>
+  <thead><tr><th>Documento</th><th>Nombre</th><th>Correo</th><th>Programa</th><th>Modalidad</th><th></th></tr></thead>
+  <tbody id="tablaAprendices"></tbody>
+</table>
+<script src="../JS/07-registro-aprendices.js"></script></body></html>
